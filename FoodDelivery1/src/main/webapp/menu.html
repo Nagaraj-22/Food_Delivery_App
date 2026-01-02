@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Restaurant Menu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        /* ===== HEADER ===== */
+        .header {
+            background-color: #e23744;
+            color: white;
+            padding: 15px 30px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* ===== MENU CONTAINER ===== */
+        .menu-container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* ===== MENU CARD ===== */
+        .menu-card {
+            background-color: white;
+            border-radius: 10px;
+            display: flex;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .menu-card img {
+            width: 220px;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .menu-details {
+            padding: 15px 20px;
+            flex: 1;
+        }
+
+        .menu-id {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 5px;
+        }
+
+        .menu-name {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .menu-desc {
+            font-size: 14px;
+            color: #666;
+            margin: 8px 0;
+        }
+
+        .menu-price {
+            font-size: 18px;
+            font-weight: bold;
+            color: #24963f;
+        }
+
+        .restaurant-id {
+            font-size: 13px;
+            color: #999;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    Restaurant Menu
+</div>
+
+<div class="menu-container">
+
+    <!-- MENU ITEM -->
+    <div class="menu-card">
+        <img src="images/corn_pizza.jpg" alt="Corn Pizza">
+
+        <div class="menu-details">
+            <div class="menu-id">Menu ID: 101</div>
+            <div class="menu-name">Corn Pizza</div>
+            <div class="menu-desc">
+                Sweet corn kernels layered over a cheesy base with a soft crust, offering a mild and buttery flavor.
+            </div>
+            <div class="menu-price">₹249</div>
+            <div class="restaurant-id">Restaurant ID: 4</div>
+        </div>
+    </div>
+
+    <!-- MENU ITEM -->
+    <div class="menu-card">
+        <img src="images/paneer_pizza.jpg" alt="Paneer Pizza">
+
+        <div class="menu-details">
+            <div class="menu-id">Menu ID: 102</div>
+            <div class="menu-name">Paneer Pizza</div>
+            <div class="menu-desc">
+                Soft paneer cubes with spices and vegetables baked on a cheesy crust for a rich Indian flavor.
+            </div>
+            <div class="menu-price">₹299</div>
+            <div class="restaurant-id">Restaurant ID: 4</div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
